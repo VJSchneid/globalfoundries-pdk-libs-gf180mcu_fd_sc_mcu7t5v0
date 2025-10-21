@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-module gf180mcu_fd_sc_mcu7t5v0__oai33_2( B3, B2, ZN, B1, A3, A2, A1 );
+module gf180mcu_fd_sc_mcu7t5v0__oai33_2_func_func_func( B3, B2, ZN, B1, A3, A2, A1 );
 input A1, A2, A3, B1, B2, B3;
 output ZN;
 

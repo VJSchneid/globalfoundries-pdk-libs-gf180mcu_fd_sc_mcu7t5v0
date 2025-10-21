@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-module gf180mcu_fd_sc_mcu7t5v0__nor2_4( ZN, A2, A1 );
+module gf180mcu_fd_sc_mcu7t5v0__nor2_4_func_func_func( ZN, A2, A1 );
 input A1, A2;
 output ZN;
 
